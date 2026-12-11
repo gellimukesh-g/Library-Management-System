@@ -81,19 +81,3 @@ The original Java console project does not develop or call any external API. The
 
 The report's original implementation is a classroom-level console demonstration. The web page is an additional adaptation created for presentation and demonstration; it is not the implementation described in the original report. Neither version is a production library platform.
 
-## Suggested GitHub upload steps
-
-1. Create a **public** GitHub repository named `Library-Management-System`.
-2. Upload this folder's contents, keeping the folder structure.
-3. Add the final project report PDF to `docs/`.
-4. Check that the PPTX, Java source, web page, and README are visible in the repository.
-5. Copy the public repository URL and submit it in the Google Form shared by your faculty.
-
-## Future enhancements
-
-- Persist Java records in MySQL or another database.
-- Add member accounts and librarian login.
-- Record borrower and issue/return dates.
-- Add overdue tracking and fine calculation.
-- Add role-based access and automated tests.
-
